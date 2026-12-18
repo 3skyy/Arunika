@@ -267,6 +267,7 @@ var EP=[
  {h:"Piala",j:"Rekap Babak 1 Zona Stasiun",d:"Rangkuman hasil 10 laga Zona Stasiun. Cari timmu di bagian Piala Arunika.",yt:"UDVsVo43xVU"},
  {h:"Piala",j:"Pendaftaran Piala Arunika Sudah Ditutup!",d:"Terima kasih untuk semua pendaftar. Tunggu pendaftaran berikutnya.",yt:"yCFdZw-2fH4"},
  {h:"Piala",j:"LAGA HARI INI! 20 Tim Bertarung di Zona Stasiun",d:"Pengumuman laga Babak 1 Zona Stasiun. Tebak skornya!",yt:"TNwVnL8_-fY"},
+ {h:21,j:"Taman Bermain Menang, Presiden Malah Nyangkut di Perosotan",d:"Taman Bermain menang 20 lawan 16. Taman Bermain Arunika berdiri di depan Masjid Raya: perosotan pelangi, ayunan, jungkat-jungkit, bak pasir. Alwi jadi Penjaga Masjid.",yt:"gcSiSYt5rR0"},
  {h:20,j:"21 Lawan 5! Masjid Raya Menang, Presiden Malah Ketiduran di Serambi",d:"Masjid Raya menang telak (komentar Kelvinzas 21 like). Masjid Raya Arunika berdiri dengan kubah hijau, menara tinggi, dan tempat wudhu.",yt:"mlYUm3vwKew"},
  {h:19,j:"18 Lawan 1! TPQ Menang Telak, Presiden Malah Ikut Ngaji",d:"TPQ menang telak (komentar romjijr 37 like). TPQ Arunika berdiri di samping masjid, belajar gratis untuk anak warga.",yt:"UNQue46QIQk"},
  {h:18,j:"Hotel 13 vs Bakso 12! Hampir Seri, Presiden Bangun DUA-DUANYA",d:"Warung Bakso menang tipis (komentar REFHAN-m4w 27 like). Karena hampir seri, Warung Bakso dan Hotel Arunika dibangun dua-duanya.",yt:"MVWP9cSJjW4"},
@@ -288,9 +289,12 @@ var EP=[
  {h:"Piala",j:"Piala Arunika Babak 1 Zona Karang Utara",d:"10 laga penuh 3D (Laga 157–166) – Adu Penalti 7–8!",yt:"lZ8dytlH5sk"},
  {h:"Piala",j:"Piala Arunika Babak 1 Zona Bukit Selatan",d:"10 laga penuh 3D (Laga 167–176) – 4 Laga Adu Penalti!",yt:"o2B_X3sQ-ZE"},
  {h:"Piala",j:"Piala Arunika Babak 1 Zona Mercusuar",d:"10 laga penuh 3D (Laga 177–186) – NEYNIKA Turun Lapangan!",yt:"HkKuaM4LjdM"},
- {h:"Piala",j:"Piala Arunika Babak 1 Zona Bank Sampah",d:"10 laga penuh 3D (Laga 187–196) – REKOR Adu Penalti 17–18!",yt:"HY9yUpnHZm4"}
+ {h:"Piala",j:"Piala Arunika Babak 1 Zona Bank Sampah",d:"10 laga penuh 3D (Laga 187–196) – REKOR Adu Penalti 17–18!",yt:"HY9yUpnHZm4"},
+ {h:"Piala",j:"Piala Arunika Babak 1 Zona Kampung Nelayan",d:"10 laga penuh 3D (Laga 197–206) –RONNIKA vs KIJANG PUTIH",yt:"jkPLmKRpkkM"},
+ {h:"Piala",j:"Piala Arunika Babak 1 Zona Lapangan Arunika",d:"9 laga penuh 3D (Laga 207–215) – 4 Laga Adu Penalti!",yt:"uGngvvzBI6g"},
+ {h:"Piala",j:"Piala Arunika Babak 1 Zona Barak Tentara",d:"10 laga penuh 3D (Laga 216–225) Adu Penalti & Gol Dramatis",yt:"9-2k9SWRnic"}
 ];
-var BARU={h:20,isi:["Hasil voting: Masjid Raya menang telak, 21 orang lawan 5. Komentar teratas dari Kelvinzas (21 like).", "Masjid Raya Arunika berdiri di tepi kota: kubah hijau besar, menara tinggi, tempat wudhu yang bersih.", "Saat azan, warga berdatangan. Anak-anak TPQ ikut salat di barisan belakang.", "Setelah salat, Presiden Arun ketiduran di serambi masjid.", "Voting berikutnya: A Stasiun Kereta, B Taman Bermain."]};
+var BARU={h:21,isi:["Hasil voting: Taman Bermain menang, 20 orang lawan 16. Komentar teratas dapat 23 like.", "Taman Bermain Arunika berdiri di depan Masjid Raya: perosotan pelangi, ayunan, jungkat-jungkit, dan bak pasir.", "Anak-anak TPQ bermain; Presiden Arun ikut main perosotan dan nyangkut di tengah.", "Alwi resmi jadi Penjaga Masjid Raya.", "Voting berikutnya: A Stasiun Kereta, B Sirkuit Balap."]};
 var esc=function(t){return String(t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});};
 document.getElementById('barujudul').textContent='Baru di Hari '+BARU.h;
 document.getElementById('barulist').innerHTML=BARU.isi.map(function(x){return '<li>'+esc(x)+'</li>';}).join('');
